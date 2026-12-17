@@ -1,4 +1,3 @@
-"""Generate synthetic student data, train a model, save data and model."""
 import joblib
 import numpy as np
 import pandas as pd
